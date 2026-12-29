@@ -57,7 +57,7 @@ secrets {
 
 dependencies {
     implementation(project(":deviceinfo"))
-    implementation(project(":permission"))
+    implementation("com.github.head-js.preset-android:permission:permission-0.0.2")
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.exifinterface:exifinterface:1.3.7")

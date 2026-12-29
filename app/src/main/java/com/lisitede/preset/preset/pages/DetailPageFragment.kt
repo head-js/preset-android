@@ -40,8 +40,8 @@ import com.lisitede.preset.deviceinfo.AppInfoRepository
 import com.lisitede.preset.deviceinfo.DeviceIdentityRepository
 import com.lisitede.preset.deviceinfo.DeviceInfoEntry
 import com.lisitede.preset.deviceinfo.DeviceInfoRepository
-import com.lisitede.preset.permission.PermissionController
-import com.lisitede.preset.permission.PermissionFailureReason
+import com.lisitede.preset.android.permission.PermissionController
+import com.lisitede.preset.android.permission.PermissionFailureReason
 import com.lisitede.preset.preset.App
 import com.lisitede.preset.preset.R
 import com.lisitede.preset.preset.dialog.DetailInfoDialogData

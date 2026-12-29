@@ -1,0 +1,4 @@
+jdk:
+  - openjdk17
+install:
+  - bash ./gradlew :permission:publishToMavenLocal -PpermissionTag="$VERSION"

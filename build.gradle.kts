@@ -1,6 +1,5 @@
 buildscript {
     repositories {
-        maven { url = uri("https://maven.aliyun.com/repository/central") }
         mavenCentral()
     }
     dependencies {

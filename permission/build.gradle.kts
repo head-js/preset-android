@@ -4,14 +4,14 @@ plugins {
     `maven-publish`
 }
 
-val libraryVersion = "0.0.2"
+val libraryVersion = "0.0.3"
 
 android {
     namespace = "com.lisitede.preset.android.permission"
     compileSdk = 36
 
     defaultConfig {
-        minSdk = 21
+        minSdk = 26
     }
 
     publishing {

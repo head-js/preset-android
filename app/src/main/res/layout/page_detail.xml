@@ -33,191 +33,81 @@
                 android:layout_marginBottom="8dp"
                 android:text="Show App &amp; Identity" />
 
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical">
+            <Button
+                android:id="@+id/readFusedLocationButton"
+                style="@style/LocationReadButton"
+                android:text="@string/read_fused_coarse_location" />
 
-                <Button
-                    android:id="@+id/readSmsButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:text="@string/read_sms" />
+            <TextView
+                android:id="@+id/fusedLocationResult"
+                style="@style/LocationReadResult" />
 
-                <TextView
-                    android:id="@+id/smsResult"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:padding="8dp"
-                    android:textIsSelectable="true"
-                    android:visibility="gone" />
+            <Button
+                android:id="@+id/readFusedFineLocationButton"
+                style="@style/LocationReadButton"
+                android:layout_marginBottom="8dp"
+                android:text="@string/read_fused_fine_location" />
 
-            </LinearLayout>
+            <TextView
+                android:id="@+id/fusedFineLocationResult"
+                style="@style/LocationReadResult" />
 
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp"
-                android:orientation="vertical">
+            <Button
+                android:id="@+id/readFusedLastKnownLocationButton"
+                style="@style/LocationReadButton"
+                android:text="@string/read_fused_last_known_coarse_location" />
 
-                <Button
-                    android:id="@+id/readFusedLocationButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:text="@string/read_fused_location" />
+            <TextView
+                android:id="@+id/fusedLastKnownLocationResult"
+                style="@style/LocationReadResult" />
 
-                <TextView
-                    android:id="@+id/fusedLocationResult"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:padding="8dp"
-                    android:textIsSelectable="true"
-                    android:visibility="gone" />
+            <Button
+                android:id="@+id/readFusedLastKnownFineLocationButton"
+                style="@style/LocationReadButton"
+                android:layout_marginBottom="8dp"
+                android:text="@string/read_fused_last_known_fine_location" />
 
-                <Button
-                    android:id="@+id/copyFusedLocationLogButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:text="@string/copy_fused_location_log"
-                    android:visibility="gone" />
+            <TextView
+                android:id="@+id/fusedLastKnownFineLocationResult"
+                style="@style/LocationReadResult" />
 
-                <TextView
-                    android:id="@+id/fusedLocationLog"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:fontFamily="monospace"
-                    android:padding="8dp"
-                    android:textIsSelectable="true"
-                    android:textSize="12sp"
-                    android:visibility="gone" />
+            <Button
+                android:id="@+id/readNetworkLocationButton"
+                style="@style/LocationReadButton"
+                android:text="@string/read_network_coarse_location" />
 
-            </LinearLayout>
+            <TextView
+                android:id="@+id/networkLocationResult"
+                style="@style/LocationReadResult" />
 
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp"
-                android:orientation="vertical">
+            <Button
+                android:id="@+id/readNetworkFineLocationButton"
+                style="@style/LocationReadButton"
+                android:layout_marginBottom="8dp"
+                android:text="@string/read_network_fine_location" />
 
-                <Button
-                    android:id="@+id/readFusedLastKnownLocationButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:text="@string/read_fused_last_known_location" />
+            <TextView
+                android:id="@+id/networkFineLocationResult"
+                style="@style/LocationReadResult" />
 
-                <TextView
-                    android:id="@+id/fusedLastKnownLocationResult"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:padding="8dp"
-                    android:textIsSelectable="true"
-                    android:visibility="gone" />
+            <Button
+                android:id="@+id/readNetworkLastKnownLocationButton"
+                style="@style/LocationReadButton"
+                android:text="@string/read_network_last_known_coarse_location" />
 
-                <Button
-                    android:id="@+id/copyFusedLastKnownLocationLogButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:text="@string/copy_fused_last_known_location_log"
-                    android:visibility="gone" />
+            <TextView
+                android:id="@+id/networkLastKnownLocationResult"
+                style="@style/LocationReadResult" />
 
-                <TextView
-                    android:id="@+id/fusedLastKnownLocationLog"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:fontFamily="monospace"
-                    android:padding="8dp"
-                    android:textIsSelectable="true"
-                    android:textSize="12sp"
-                    android:visibility="gone" />
+            <Button
+                android:id="@+id/readNetworkLastKnownFineLocationButton"
+                style="@style/LocationReadButton"
+                android:layout_marginBottom="8dp"
+                android:text="@string/read_network_last_known_fine_location" />
 
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp"
-                android:orientation="vertical">
-
-                <Button
-                    android:id="@+id/readNetworkLocationButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:text="@string/read_network_location" />
-
-                <TextView
-                    android:id="@+id/networkLocationResult"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:padding="8dp"
-                    android:textIsSelectable="true"
-                    android:visibility="gone" />
-
-                <Button
-                    android:id="@+id/copyNetworkLocationLogButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:text="@string/copy_network_location_log"
-                    android:visibility="gone" />
-
-                <TextView
-                    android:id="@+id/networkLocationLog"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:fontFamily="monospace"
-                    android:padding="8dp"
-                    android:textIsSelectable="true"
-                    android:textSize="12sp"
-                    android:visibility="gone" />
-
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp"
-                android:orientation="vertical">
-
-                <Button
-                    android:id="@+id/readNetworkLastKnownLocationButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:text="@string/read_network_last_known_location" />
-
-                <TextView
-                    android:id="@+id/networkLastKnownLocationResult"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:padding="8dp"
-                    android:textIsSelectable="true"
-                    android:visibility="gone" />
-
-                <Button
-                    android:id="@+id/copyNetworkLastKnownLocationLogButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:text="@string/copy_network_last_known_location_log"
-                    android:visibility="gone" />
-
-                <TextView
-                    android:id="@+id/networkLastKnownLocationLog"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:fontFamily="monospace"
-                    android:padding="8dp"
-                    android:textIsSelectable="true"
-                    android:textSize="12sp"
-                    android:visibility="gone" />
-
-            </LinearLayout>
+            <TextView
+                android:id="@+id/networkLastKnownFineLocationResult"
+                style="@style/LocationReadResult" />
 
             <LinearLayout
                 android:id="@+id/detailList"

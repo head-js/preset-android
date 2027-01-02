@@ -1,9 +1,9 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
 import android.content.Context
 import android.provider.Settings
 import android.view.accessibility.AccessibilityManager
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 import java.util.Locale
 import java.util.TimeZone
 

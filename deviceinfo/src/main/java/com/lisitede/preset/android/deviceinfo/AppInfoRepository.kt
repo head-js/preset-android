@@ -1,7 +1,7 @@
-package com.lisitede.preset.deviceinfo
+package com.lisitede.preset.android.deviceinfo
 
 import android.content.Context
-import com.lisitede.preset.deviceinfo.collectors.AppInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.AppInfoCollector
 
 class AppInfoRepository(context: Context) {
     private val appInfoCollector = AppInfoCollector(context)

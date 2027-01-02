@@ -1,4 +1,4 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -7,7 +7,7 @@ import android.provider.Settings
 import android.telephony.SubscriptionInfo
 import android.telephony.SubscriptionManager
 import android.telephony.TelephonyManager
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 
 /**
  * 运营商/归属地族。各字段的声明/弹窗/PII 详见对应 read* 方法的 KDoc。

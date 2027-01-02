@@ -1,8 +1,8 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
 import android.annotation.SuppressLint
 import android.os.Build
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 
 /**
  * 设备身份型号与 Android 构建系统版本类字段，全部读取自 [android.os.Build]。

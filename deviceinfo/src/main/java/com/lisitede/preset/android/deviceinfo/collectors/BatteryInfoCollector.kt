@@ -1,11 +1,11 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.os.BatteryManager
 import android.os.Build
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 
 internal data class BatteryInfo(
     /** 当前电池电量百分比，API 21+。 */

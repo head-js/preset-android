@@ -23,9 +23,9 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
 import com.lisitede.preset.android.permission.PermissionController
-import com.lisitede.preset.deviceinfo.AppInfoRepository
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
-import com.lisitede.preset.deviceinfo.DeviceInfoRepository
+import com.lisitede.preset.android.deviceinfo.AppInfoRepository
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoRepository
 import com.lisitede.preset.android.app.App
 import com.lisitede.preset.android.app.R
 import com.lisitede.preset.android.app.dialog.DetailInfoDialogData

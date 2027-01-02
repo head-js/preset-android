@@ -1,4 +1,4 @@
-package com.lisitede.preset.deviceinfo
+package com.lisitede.preset.android.deviceinfo
 
 /**
  * 一条已采集的设备信息。

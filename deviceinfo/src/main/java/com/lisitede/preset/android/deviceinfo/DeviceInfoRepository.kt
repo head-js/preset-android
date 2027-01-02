@@ -1,18 +1,18 @@
-package com.lisitede.preset.deviceinfo
+package com.lisitede.preset.android.deviceinfo
 
 import android.content.Context
-import com.lisitede.preset.deviceinfo.collectors.BatteryInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.BuildInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.ConnectivityInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.CpuInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.DeveloperInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.DisplayInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.LocaleInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.MemoryInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.PowerInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.RomInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.StorageInfoCollector
-import com.lisitede.preset.deviceinfo.collectors.TelephonyInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.BatteryInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.BuildInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.ConnectivityInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.CpuInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.DeveloperInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.DisplayInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.LocaleInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.MemoryInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.PowerInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.RomInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.StorageInfoCollector
+import com.lisitede.preset.android.deviceinfo.collectors.TelephonyInfoCollector
 
 class DeviceInfoRepository(context: Context) {
     private val buildInfoCollector = BuildInfoCollector()

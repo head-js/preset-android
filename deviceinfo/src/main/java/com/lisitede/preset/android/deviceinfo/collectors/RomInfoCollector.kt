@@ -1,6 +1,6 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 
 /**
  * ROM 相关 system property 原始读取结果。

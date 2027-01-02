@@ -3,8 +3,8 @@ package com.lisitede.preset.android.app
 import android.app.Application
 import com.kongzue.dialogx.DialogX
 import com.lynx.tasm.LynxEnv
-import com.lisitede.preset.deviceinfo.DeviceIdentityRepository
-import com.lisitede.preset.deviceinfo.DeviceInfoRepository
+import com.lisitede.preset.android.deviceinfo.DeviceIdentityRepository
+import com.lisitede.preset.android.deviceinfo.DeviceInfoRepository
 
 class App : Application() {
 

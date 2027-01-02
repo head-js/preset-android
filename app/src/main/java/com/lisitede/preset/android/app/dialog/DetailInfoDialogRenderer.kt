@@ -8,7 +8,7 @@ import android.widget.TextView
 import com.kongzue.dialogx.dialogs.CustomDialog
 import com.kongzue.dialogx.interfaces.DialogLifecycleCallback
 import com.kongzue.dialogx.interfaces.OnBindView
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 import com.lisitede.preset.android.app.R
 import com.stx.xhb.xbanner.XBanner
 import com.stx.xhb.xbanner.entity.SimpleBannerInfo

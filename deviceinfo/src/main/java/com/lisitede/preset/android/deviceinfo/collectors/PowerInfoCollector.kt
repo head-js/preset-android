@@ -1,8 +1,8 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
 import android.content.Context
 import android.os.PowerManager
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 
 internal data class PowerInfo(
     /** 当前是否启用省电模式。 */

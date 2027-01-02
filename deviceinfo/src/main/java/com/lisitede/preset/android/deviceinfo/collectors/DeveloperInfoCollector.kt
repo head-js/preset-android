@@ -1,8 +1,8 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
 import android.content.Context
 import android.provider.Settings
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 
 internal data class DeveloperInfo(
     /** 系统 ADB 设置是否启用，API 17+。 */

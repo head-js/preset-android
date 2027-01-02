@@ -1,8 +1,8 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
 import android.system.Os
 import android.system.OsConstants
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 
 internal data class CpuInfo(
     /** 系统配置的逻辑处理器数量，API 21+。 */

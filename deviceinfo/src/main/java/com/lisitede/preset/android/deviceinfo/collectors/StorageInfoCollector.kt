@@ -1,8 +1,8 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
 import android.os.Environment
 import android.os.StatFs
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 
 internal data class StorageInfo(
     /** 内部数据分区总容量，单位为 byte，API 18+。 */

@@ -3,4 +3,9 @@ jdk:
 install:
   - java -version
   - bash ./gradlew --version
-  - bash ./gradlew :permission:publishToMavenLocal -PpermissionTag="$VERSION"
+  - >-
+    case "$VERSION" in
+      permission-*) bash ./gradlew :permission:publishToMavenLocal -PpermissionTag="$VERSION" ;;
+      deviceinfo-*) bash ./gradlew :deviceinfo:publishToMavenLocal -PdeviceinfoTag="$VERSION" ;;
+      *) echo "Expected permission-X.Y.Z or deviceinfo-X.Y.Z" >&2; exit 1 ;;
+    esac

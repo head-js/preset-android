@@ -1,4 +1,4 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
 import android.app.Application
 import android.content.Context
@@ -6,7 +6,7 @@ import android.telephony.TelephonyManager
 import com.github.gzuliyujiang.oaid.DeviceIdentifier
 import com.google.android.gms.ads.identifier.AdvertisingIdClient
 import com.google.android.gms.common.GooglePlayServicesNotAvailableException
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 
 /**
  * 设备标识族读取结果。各字段的声明/弹窗/PII 详见对应 read* 方法的 KDoc。

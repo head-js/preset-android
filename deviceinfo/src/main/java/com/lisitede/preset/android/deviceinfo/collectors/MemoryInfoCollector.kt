@@ -1,9 +1,9 @@
-package com.lisitede.preset.deviceinfo.collectors
+package com.lisitede.preset.android.deviceinfo.collectors
 
 import android.app.ActivityManager
 import android.content.Context
 import android.os.Build
-import com.lisitede.preset.deviceinfo.DeviceInfoEntry
+import com.lisitede.preset.android.deviceinfo.DeviceInfoEntry
 
 internal data class MemoryInfo(
     /** 内核可访问的总内存，单位为 byte，API 16+。 */

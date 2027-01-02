@@ -6,17 +6,17 @@
 
     <fragment
         android:id="@+id/planPageFragment"
-        android:name="com.lisitede.preset.preset.pages.PlanPageFragment"
+        android:name="com.lisitede.preset.android.app.pages.PlanPageFragment"
         android:label="Plan" />
 
     <fragment
         android:id="@+id/phasePageFragment"
-        android:name="com.lisitede.preset.preset.pages.PhasePageFragment"
+        android:name="com.lisitede.preset.android.app.pages.PhasePageFragment"
         android:label="Phase" />
 
     <fragment
         android:id="@+id/taskPageFragment"
-        android:name="com.lisitede.preset.preset.pages.TaskPageFragment"
+        android:name="com.lisitede.preset.android.app.pages.TaskPageFragment"
         android:label="Task" />
 
 </navigation>

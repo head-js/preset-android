@@ -6,7 +6,7 @@
 
     <fragment
         android:id="@+id/loginPageFragment"
-        android:name="com.lisitede.preset.preset.pages.LoginPageFragment"
+        android:name="com.lisitede.preset.android.app.pages.LoginPageFragment"
         android:label="Login" />
 
 </navigation>

@@ -19,7 +19,7 @@
             android:textColor="#888888"
             android:layout_marginBottom="8dp" />
 
-        <com.lisitede.preset.preset.views.ProfileCardView
+        <com.lisitede.preset.android.app.views.ProfileCardView
             android:id="@+id/profileCardView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content" />
@@ -33,7 +33,7 @@
             android:layout_marginTop="24dp"
             android:layout_marginBottom="8dp" />
 
-        <com.lisitede.preset.preset.views.LottieCard
+        <com.lisitede.preset.android.app.views.LottieCard
             android:id="@+id/lottieCard"
             android:layout_width="match_parent"
             android:layout_height="200dp" />
@@ -47,7 +47,7 @@
             android:layout_marginTop="24dp"
             android:layout_marginBottom="8dp" />
 
-        <com.lisitede.preset.preset.views.LynxCard
+        <com.lisitede.preset.android.app.views.LynxCard
             android:id="@+id/lynxCard"
             android:layout_width="match_parent"
             android:layout_height="200dp" />

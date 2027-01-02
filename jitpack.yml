@@ -1,4 +1,6 @@
 jdk:
-  - openjdk17
+  - openjdk21
 install:
+  - java -version
+  - bash ./gradlew --version
   - bash ./gradlew :permission:publishToMavenLocal -PpermissionTag="$VERSION"

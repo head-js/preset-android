@@ -6,22 +6,22 @@
 
     <fragment
         android:id="@+id/homePageFragment"
-        android:name="com.lisitede.preset.preset.pages.HomePageFragment"
+        android:name="com.lisitede.preset.android.app.pages.HomePageFragment"
         android:label="首页" />
 
     <fragment
         android:id="@+id/detailPageFragment"
-        android:name="com.lisitede.preset.preset.pages.DetailPageFragment"
+        android:name="com.lisitede.preset.android.app.pages.DetailPageFragment"
         android:label="详情" />
 
     <fragment
         android:id="@+id/webPageFragment"
-        android:name="com.lisitede.preset.preset.pages.WebPageFragment"
+        android:name="com.lisitede.preset.android.app.pages.WebPageFragment"
         android:label="网页" />
 
     <fragment
         android:id="@+id/profilePageFragment"
-        android:name="com.lisitede.preset.preset.pages.ProfilePageFragment"
+        android:name="com.lisitede.preset.android.app.pages.ProfilePageFragment"
         android:label="个人" />
 
 </navigation>
